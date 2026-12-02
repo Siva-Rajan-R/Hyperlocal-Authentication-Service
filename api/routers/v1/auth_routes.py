@@ -1477,7 +1477,6 @@ async def callback(
                     or str(additional_infos.get("entity_type") or "").lower() in ("app", "mobile")
                     or str(additional_infos.get("service") or "").upper() in ("HYPERLOCAL_APP", "DIGITAL_STORE", "SHOPIQ")
                 ))
-                or (effective_temp_id)
             )
 
             try:

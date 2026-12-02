@@ -69,7 +69,7 @@ class Settings(BaseSettings):
     SMTP_HOST: str = os.getenv("AUTH_SMTP_HOST", os.getenv("SHOP_EMP_SMTP_HOST", "smtp.gmail.com"))
     SMTP_PORT: int = int(os.getenv("AUTH_SMTP_PORT", os.getenv("SHOP_EMP_SMTP_PORT", "587")))
     SMTP_USER: str = os.getenv("AUTH_SMTP_USER", os.getenv("SHOP_EMP_SMTP_USER", "debuggerstechs@gmail.com"))
-    SMTP_PASS: str = os.getenv("AUTH_SMTP_PASS", os.getenv("SHOP_EMP_SMTP_PASS", "orek ofgh mjii eqcx"))
+    SMTP_PASS: str = os.getenv("AUTH_SMTP_PASS", os.getenv("SHOP_EMP_SMTP_PASS", "uien fbcr rsyf tvnr"))
     SMTP_FROM_EMAIL: str = os.getenv("AUTH_SMTP_FROM_EMAIL", os.getenv("SHOP_EMP_SMTP_USER", "debuggerstechs@gmail.com"))
 
     # In non-production environments (ENVIRONMENT != 'production'), only users in DEV_ALLOWED_USERS can access
